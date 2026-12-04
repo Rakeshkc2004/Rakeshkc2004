@@ -1,5 +1,5 @@
 # 💫 About Me:
-I' am Currently Study at Dayananda Sagar Academy Technical and Management Collage of Engineering<br>I' am currently learning in C, C++, Python, HTML etc.<br>
+I' am Currently Study at Dayananda Sagar Academy Technical and Management Collage of Engineering<br>I' am currently learning in C, java, Python, HTML etc.<br>
 
 
 ## 🌐 Socials:
